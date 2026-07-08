@@ -13,7 +13,6 @@ print(f"Listening for telemetry on port {UDP_PORT}...")
 print("Look for the VPython browser window to open!")
 
 # --- 2. 3D Environment Setup ---
-# This creates a local web server and opens a 3D canvas in your default browser
 scene = canvas(title="ESP32 BNO085 Digital Twin", width=800, height=600)
 scene.background = color.gray(0.1)
 
